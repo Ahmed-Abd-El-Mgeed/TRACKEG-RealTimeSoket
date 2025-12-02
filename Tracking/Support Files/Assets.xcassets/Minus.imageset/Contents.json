@@ -1,0 +1,21 @@
+{
+  "images" : [
+    {
+      "filename" : "3741737_bussiness_ecommerce_marketplace_minus_onlinestore_icon.png",
+      "idiom" : "universal",
+      "scale" : "1x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "2x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "3x"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}
